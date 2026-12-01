@@ -97,9 +97,8 @@ namespace SyatiManager.Source.Libraries {
         public string Author
             { get; set; } = string.Empty;
 
-        [AllowNull]
         public string[] Categories
-            { get; set; }
+            { get; set; } = [];
 
         [AllowNull]
         public InstallSource Install
