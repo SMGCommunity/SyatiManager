@@ -1045,7 +1045,7 @@
     "FolderName": "LavaJamboSunPlanet",
     "Description": "The Giant lava planet from Melty Molten Galaxy (Sinking Lava Spire), ported to SMG2.",
     "Author": "GlacialVitality",
-    "Categories": [ "Object", "Port" ],
+    "Categories": [ "Object", "Port/Restoration" ],
     "Install": "git:https://github.com/glacialvitality/LavaJamboSunPlanet"
   },
   {
@@ -1061,7 +1061,7 @@
     "FolderName": "BeamGoRoundPlanet",
     "Description": "The BeamGoRoundPlanet Object from Dreadnought Ported to SMG2",
     "Author": "GlacialVitality",
-    "Categories": [ "Object", "Port" ],
+    "Categories": [ "Object", "Port/Restoration" ],
     "Install": "git:https://github.com/glacialvitality/BeamGoRoundPlanet"
   },
   {
@@ -1069,7 +1069,7 @@
     "FolderName": "UFOBaseRestored",
     "Description": "UFOs from Battlerock Galaxy ported to SMG2",
     "Author": "GlacialVitality",
-    "Categories": [ "Object", "Port" ],
+    "Categories": [ "Object", "Port/Restoration" ],
     "Install": "git:https://github.com/glacialvitality/UFOBaseRestored"
   },
   {
@@ -1183,5 +1183,299 @@
     "Description": "Class: RevolvingWayObj. Restoration of the scrapped RevolvingWay from the first game.\nNote to other Module Developers: This module uses SceneObj Slot 22",
     "Categories": [ "Port/Restoration", "Map" ],
     "Install": "git:https://github.com/Gabbo089/SMG2_RevolvingWayObj"
+  },
+  {
+    "Name": "Screen Tint Area",
+    "FolderName": "ScreenTintArea",
+    "Author": "VTXG, Bavario, Puffy",
+    "Description": "Applies a color tint effect to the screen.",
+    "Install": "lginc:ScreenTintArea"
+  },
+  {
+    "Name": "Skewer",
+    "FolderName": "SpikeStick",
+    "Author": "VTXG, Bavario",
+    "Description": "Port of the 3DL skewer obstacles.",
+    "Install": "lginc:SpikeStick"
+  },
+  {
+    "Name": "NoJumpArea",
+    "FolderName": "NoJumpArea",
+    "Author": "Aba Gamer, Bavario, VTXG, Super Hackio",
+    "Description": "NoJumpArea",
+    "Install": "git:https://github.com/aba4gamer/NoJumpArea"
+  },
+  {
+    "Name": "EyeBeamer to SMG2",
+    "FolderName": "SMG2_EyeBeamer",
+    "Author": "synthwave",
+    "Description": "Port of the Eye Beamer obstacle to SMG2",
+    "Install": "git:https://github.com/synthwvve/SMG2_EyeBeamer"
+  },
+  {
+    "Name": "RaceStarterObj",
+    "FolderName": "RaceStarterObj",
+    "Author": "EterSky",
+    "Description": "An object for countdowns like in Fluzzard stars",
+    "Install": "git:https://github.com/EterSky/RaceStarterObj"
+  },
+  {
+    "Name": "DirectionalBlock",
+    "FolderName": "DirectionalBlock",
+    "Author": "Puffy",
+    "Description": "The Directional Block from Super Mario 3D Land!",
+    "Install": "git:https://github.com/Puffy77/DirectionalBlock"
+  },
+  {
+    "Name": "GrindRail",
+    "FolderName": "GrindRail",
+    "Author": "Puffy",
+    "Description": "Grind Rails in SMG2!",
+    "Install": "git:https://github.com/Puffy77/GrindRail"
+  },
+  {
+    "Name": "TrickRabbitFreeRun in SMG2",
+    "FolderName": "SMG2_TrickRabbitFreeRun",
+    "Author": "gaimerI17",
+    "Description": "Gold Leaf rabbit in SMG2.",
+    "Install": "git:https://github.com/gaimerI/SMG2_TrickRabbitFreeRun"
+  },
+  {
+    "Name": "MarioLauncherAttractor",
+    "FolderName": "MarioLauncherAttractor",
+    "Author": "gaimerI17",
+    "Description": "A gravity that affects the player if they are shot from a Player Cannon.",
+    "Install": "git:https://github.com/gaimerI/MarioLauncherAttractor"
+  },
+  {
+    "Name": "LavaStrangeRock",
+    "FolderName": "LavaStrangeRock",
+    "Author": "gaimerI17",
+    "Description": "The weird things from Melty Molten Galaxy.",
+    "Install": "git:https://github.com/gaimerI/LavaStrangeRock"
+  },
+  {
+    "Name": "Custom Sling Star Colors",
+    "FolderName": "Custom-Spin-Driver-Color",
+    "Author": "Myron Dragon",
+    "Description": "A simple patch that allow custom color on a sling star.",
+    "Install": "git:https://github.com/MyronDragon/Custom-Spin-Driver-Color"
+  },
+  {
+    "Name": "Restart Cube to SMG2",
+    "FolderName": "RestartCube",
+    "Author": "Myron Dragon",
+    "Description": "re-implementation of the RestartCube of SMG1 in SMG2!",
+    "Install": "git:https://github.com/MyronDragon/RestartCube"
+  },
+  {
+    "Name": "FlexibleSphere to SMG2",
+    "FolderName": "FlexibleSphere",
+    "Author": "Myron Dragon",
+    "Description": "A port of the FlexibleSphere class to smg2.",
+    "Install": "git:https://github.com/MyronDragon/FlexibleSphere"
+  },
+  {
+    "Name": "Warp Area",
+    "FolderName": "WarpArea",
+    "Author": "Remastered : Myron Dragon, Original code : Evanbowl",
+    "Description": "An area that warp the player to another point on a galaxy or warp to another galaxy like SceneChangeArea.",
+    "Install": "git:https://github.com/MyronDragon/WarpArea"
+  },
+  {
+    "Name": "Bowser Jr.'s Airship'",
+    "FolderName": "SMG2_KoopaJrShipReturns",
+    "Author": "Super Hackio",
+    "Description": "TODO",
+    "Install": "git:https://github.com/SuperHackio/SMG2_KoopaJrShipReturns"
+  },
+  {
+    "Name": "IceMan",
+    "FolderName": "SMG2_IceMan",
+    "Author": "Super Hackio",
+    "Description": "",
+    "Install": "git:https://github.com/SuperHackio/SMG2_IceMan"
+  },
+  {
+    "Name": "Return of Baron Brrr",
+    "FolderName": "SMG2_IceMerameraKingReturns",
+    "Author": "Super Hackio",
+    "Description": "He will give you the cold shoulder",
+    "Install": "git:https://github.com/SuperHackio/SMG2_IceMerameraKingReturns"
+  },
+  {
+    "Name": "SMG2 Bazooka Returns",
+    "FolderName": "SMG2_BazookaReturns",
+    "Author": "Super Hackio, Bavario",
+    "Description": "A port of the Water & Electric Undergrunt Gunners from SMG1.",
+    "Install": "git:https://github.com/SuperHackio/SMG2_BazookaReturns"
+  },
+  {
+    "Name": "SMG2 Ocean Restored",
+    "FolderName": "SMG2_OceanRestored",
+    "Author": "Super Hackio",
+    "Description": "Restores several Ocean related objects that were removed from SMG2 that were present in SMG1.",
+    "Install": "git:https://github.com/SuperHackio/SMG2_OceanRestored"
+  },
+  {
+    "Name": "SMG2 WaterRoad",
+    "FolderName": "SMG2_WaterRoad",
+    "Author": "Super Hackio",
+    "Description": "The water transport tube from Sea Slide Galaxy",
+    "Install": "git:https://github.com/SuperHackio/SMG2_WaterRoad"
+  },
+  {
+    "Name": "BgmChangeObj",
+    "FolderName": "SMG2_BgmChangeObj",
+    "Author": "Super Hackio",
+    "Description": "Controls the background music based on a switch",
+    "Install": "git:https://github.com/SuperHackio/SMG2_BgmChangeObj"
+  },
+  {
+    "Name": "SMG2 SpinningBox",
+    "FolderName": "SMG2_SpinningBox",
+    "Author": "Super Hackio",
+    "Description": "The kickable ? blocks from Gold Leaf",
+    "Install": "git:https://github.com/SuperHackio/SMG2_SpinningBox"
+  },
+  {
+    "Name": "LargeChain",
+    "FolderName": "SMG2_LargeChain",
+    "Author": "Super Hackio",
+    "Description": "The large chain from buoy base, ported to SMG2",
+    "Install": "git:https://github.com/SuperHackio/SMG2_LargeChain"
+  },
+  {
+    "Name": "OceanFloaterLandParts",
+    "FolderName": "SMG2_OceanFloaterLandParts",
+    "Author": "Super Hackio",
+    "Description": "The rising platforms from Buoy Base Galaxy ported to SMG2",
+    "Install": "git:https://github.com/SuperHackio/SMG2_OceanFloaterLandParts"
+  },
+  {
+    "Name": "Ocean Wave Floater",
+    "FolderName": "SMG2_OceanWaveFloater",
+    "Author": "Super Hackio",
+    "Description": "Adds a class that allows objects which appear as if they are floating in water.",
+    "Install": "git:https://github.com/SuperHackio/SMG2_OceanWaveFloater"
+  },
+  {
+    "Name": "SeaBottomTriplePropeller",
+    "FolderName": "SMG2_SeaBottomTriplePropeller",
+    "Author": "Super Hackio",
+    "Description": "The propeller from the bottom of Buoy Base ported to SMG2.",
+    "Install": "git:https://github.com/SuperHackio/SMG2_SeaBottomTriplePropeller"
+  },
+  {
+    "Name": "SMG2 SubmarineSteam",
+    "FolderName": "SMG2_SubmarineSteam",
+    "Author": "Super Hackio",
+    "Description": "Underwater damage particle effect from Bonefin and Sea Slide",
+    "Install": "git:https://github.com/SuperHackio/SMG2_SubmarineSteam"
+  },
+  {
+    "Name": "Waterfall Cave Cover",
+    "FolderName": "SMG2_WaterfallCaveCover",
+    "Author": "Super Hackio",
+    "Description": "The breakable stone wall from Beach Bowl.",
+    "Install": "git:https://github.com/SuperHackio/SMG2_WaterfallCaveCover"
+  },
+  {
+    "Name": "DesertLandMoveSwitch in SMG2",
+    "FolderName": "SMG2_DesertLandMoveSwitch",
+    "Author": "Super Hackio",
+    "Description": "",
+    "Install": "git:https://github.com/SuperHackio/SMG2_DesertLandMoveSwitch"
+  },
+  {
+    "Name": "SMG2 PinchBGM",
+    "FolderName": "SMG2_PinchBgm",
+    "Author": "Super Hackio",
+    "Description": "",
+    "Install": "git:https://github.com/SuperHackio/SMG2_PinchBgm"
+  },
+  {
+    "Name": "SMG2 ReverseGravityRoomPlanet",
+    "FolderName": "SMG2_ReverseGravityRoomPlanet",
+    "Author": "Super Hackio",
+    "Description": "A port of ReverseGravityRoomPlanet for SMG2",
+    "Install": "git:https://github.com/SuperHackio/SMG2_ReverseGravityRoomPlanet"
+  },
+  {
+    "Name": "HipDropMoveObj in SMG2",
+    "FolderName": "SMG2_HipDropMoveObj",
+    "Author": "Super Hackio",
+    "Description": "Also includes HipDropDemoMoveObj",
+    "Install": "git:https://github.com/SuperHackio/SMG2_HipDropMoveObj"
+  },
+  {
+    "Name": "Force Shock Area",
+    "FolderName": "SMG0_ForceShockArea",
+    "Author": "Super Hackio",
+    "Description": "An area that can forcefully shock mario",
+    "Install": "git:https://github.com/SuperHackio/SMG0_ForceShockArea"
+  },
+  {
+    "Name": "Inferno DeathArea",
+    "FolderName": "SMG0_InfernoDeathArea",
+    "Author": "Super Hackio",
+    "Description": "An area that kills Cosmic Clones when they enter it",
+    "Install": "git:https://github.com/SuperHackio/SMG0_InfernoDeathArea"
+  },
+  {
+    "Name": "InfernoBgmCtrl",
+    "FolderName": "SMG0_InfernoBgmCtrl",
+    "Author": "Super Hackio",
+    "Description": "An object that will control the background music based on if cosmic clones are following you or not",
+    "Install": "git:https://github.com/SuperHackio/SMG0_InfernoBgmCtrl"
+  },
+  {
+    "Name": "Rock Mushroom speed control area (SMG0)",
+    "FolderName": "SMG0_RockSpeedArea",
+    "Author": "Super Hackio",
+    "Description": "An area that lets you control the velocity limiter for the rock mushroom",
+    "Install": "git:https://github.com/SuperHackio/SMG0_RockSpeedArea"
+  },
+  {
+    "Name": "SimpleBpkSwitchChangeObj",
+    "FolderName": "SMG0_SimpleBpkSwitchChangeObj",
+    "Author": "Super Hackio",
+    "Description": "Change BPK files using SW_A",
+    "Install": "git:https://github.com/SuperHackio/SMG0_SimpleBpkSwitchChangeObj"
+  },
+  {
+    "Name": "Extended IconAButton API",
+    "FolderName": "SMG2_ExtIconAButton",
+    "Author": "Super Hackio",
+    "Description": "API for allowing custom text on IconAButton",
+    "Install": "git:https://github.com/SuperHackio/SMG2_ExtIconAButton"
+  },
+  {
+    "Name": "Openable doors in SMG2",
+    "FolderName": "SMG0_TriggerDoor",
+    "Author": "Super Hackio",
+    "Description": "A door actor that requires you to press A to open",
+    "Install": "git:https://github.com/SuperHackio/SMG0_TriggerDoor"
+  },
+  {
+    "Name": "SMG2 Extended Minigame Teleporter",
+    "FolderName": "SMG2_PetitPorterExt",
+    "Author": "Super Hackio",
+    "Description": "This module extends the vanilla functionality of the minigame teleporters to make them more versetile.\n\nNew Features:\n- New Area that, when entered, will cancel the active minigame.\n- New ability to have a standalone teleporter if you set the minigame time limit to Zero",
+    "Install": "git:https://github.com/SuperHackio/SMG2_PetitPorterExt"
+  },
+  {
+    "Name": "More Bros enemies",
+    "FolderName": "SMG2_MoreBros",
+    "Author": "Super Hackio",
+    "Description": "Adds Fire Bros, Ice Bros, Electric Bros, and Bomb Bros to the game.",
+    "Install": "git:https://github.com/SuperHackio/SMG2_MoreBros"
+  },
+  {
+    "Name": "Power Star Crystal System",
+    "FolderName": "SMG2_PowerStarCrystal",
+    "Author": "Super Hackio",
+    "Description": "Adds the Power Star Crystal system that was seen in SM64DS. Includes the Star Switch, and Silver Star behaviour.",
+    "Install": "git:https://github.com/SuperHackio/SMG2_PowerStarCrystal"
   }
 ]
