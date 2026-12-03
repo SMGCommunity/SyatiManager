@@ -40,6 +40,14 @@
     "Install": "git:https://github.com/SMGCommunity/Syati_ClassExtensions"
   },
   {
+    "Name": "Syati Extended Camera Holder",
+    "FolderName": "Syati_ExtCameraHolder",
+    "Description": "Allows new camera types to be added to the game.",
+    "Author": "[Primary Module]",
+    "Categories": [ "Codegen", "Extension/Patch", "Primary", "System" ],
+    "Install": "git:https://github.com/SMGCommunity/Syati_ExtCameraHolder"
+  },
+  {
     "Name": "Syati Extended Save Files",
     "FolderName": "Syati_ExtGameData",
     "Description": "A module that allows the creation of new binary data chunks in GameData.bin.",
@@ -1477,5 +1485,33 @@
     "Author": "Super Hackio",
     "Description": "Adds the Power Star Crystal system that was seen in SM64DS. Includes the Star Switch, and Silver Star behaviour.",
     "Install": "git:https://github.com/SuperHackio/SMG2_PowerStarCrystal"
+  },
+  {
+    "Name": "Manta Ray",
+    "FolderName": "SMG2_SurfRay",
+    "Author": "VTXG, Evanbowl, Bavario",
+    "Description": "A port of SMG1's Manta Ray.\nDecompiled by MrL314 and ThatNintendoNerd.",
+    "Install": "git:https://github.com/Evanbowl/SMG2_SurfRay"
+  },
+  {
+    "Name": "MarblePlanet",
+    "FolderName": "SMG2_MarblePlanet",
+    "Author": "Aurum, Myron Dragon",
+    "Description": "That one balls planet with a watermelon at the center in Deep Dark Galaxy.",
+    "Install": "git:https://github.com/SMGCommunity/SMG2_MarblePlanet"
+  },
+  {
+    "Name": "Neo Mario Galaxy SpiderCocoon",
+    "FolderName": "NMG_SpiderCocoon",
+    "Author": "Aurum",
+    "Description": "SpiderCocoon ported from Neo Mario Galaxy, as seen in Eep Beep Galaxy",
+    "Install": "git:https://github.com/SMGCommunity/NMG_SpiderCocoon"
+  },
+  {
+    "Name": "Neo Mario Galaxy PlayerLeftReplacements",
+    "FolderName": "NMG_PlayerLeftReplacements",
+    "Author": "Aurum",
+    "Description": "PlayerLeftReplacements ported from Neo Mario Galaxy",
+    "Install": "git:https://github.com/SMGCommunity/NMG_PlayerLeftReplacements"
   }
 ]
