@@ -1513,5 +1513,12 @@
     "Author": "Aurum",
     "Description": "PlayerLeftReplacements ported from Neo Mario Galaxy",
     "Install": "git:https://github.com/SMGCommunity/NMG_PlayerLeftReplacements"
+  },
+  {
+    "Name": "Throwable Projectile base",
+    "FolderName": "ThrowingRockBase",
+    "Author": "Aurum, Super Hackio",
+    "Description": "Base module for throwable projectiles",
+    "Install": "lginc:ThrowingRockBase"
   }
 ]
